@@ -9,7 +9,7 @@
 
 ## Locate the SALT chip
 The SALT chip is used in the CoCo 2 and the CoCo 3 and it's location and component reference changes with the different model CoCo's.
-However, it isn't hard to find and it generally lives in the lower left hand corner of the board if you orient the cartridge port to the right. See below.
+However, it isn't hard to find and it generally lives in the lower left hand corner of the board when the cartridge port is oriented towards the right. See below.
 <br> 
 <img src="https://github.com/qbancoffee/coco_salt_replacement/blob/master/images/coco3_motherboard_top.jpg" width="450">
 <br>
@@ -27,3 +27,5 @@ Once the SALT chip is removed and the solder cleaned out, you can either directl
 <img src="https://github.com/qbancoffee/coco_salt_replacement/blob/master/images/removing_heat_sink.jpg" width="450">
 
 ## Install the pepper board
+Once a DIP socket is soldered in place, installing the pepper board is relatively easy, it's simply a matter of plugging it into the DIP socket.
+Since the footprint of the pepper board is larger than the footprint of a 16 pin DIP package, you will not be able to see the the pins if you install the pepper board while looking at it from above. Move your head around the CoCo or tilt your CoCo so that you can make sure the pepper board pins are properly aligned when installing it. Once installed, make sure the pepper board is installed with the correct orientation, make sure there are no bent pins, and especially make sure that the board was not installed with the pins offset. The pepper board can be damaged if improperly installed.
