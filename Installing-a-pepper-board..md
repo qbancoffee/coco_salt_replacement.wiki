@@ -14,7 +14,7 @@ Here are the steps.
 
 ## Locate the SALT chip
 The SALT chip is used in the CoCo 2 and the CoCo 3 and it's location and component-reference change with the different model CoCo's.
-However, it isn't hard to find and it generally lives in the lower left hand corner of the board when the cartridge port is oriented towards the right. See below.
+However, The SALT chip isn't hard to locate and it generally lives in the lower left hand corner of the board when the cartridge port is oriented towards the right. See below.
 <br> 
 <img src="https://github.com/qbancoffee/coco_salt_replacement/blob/master/images/coco3_motherboard_top.jpg" width="450">
 <br>
