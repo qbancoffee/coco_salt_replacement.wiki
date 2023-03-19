@@ -1,5 +1,8 @@
 # Installing a pepper board in a CoCo 3
 
+Removing a SALT chip and installing a pepper board requires some skill so I'm going to make some assumptions about your technical skills for the following instructions. Below are the broad stroke steps for identifying the SALT chip, removing the SALT chip, and installing the pepper board.
+Since there are many versions of the CoCo that use the SALT chip, I'm going to use a CoCo 3 for these instructions because its design seems to be more uniform. For these instructions the reference on the silkscreen for the SALT chip is IC8 but this can be different on your board so adapt the instructions for your CoCo.
+
 - [Locate the SALT chip.](#Locate-the-SALT-chip)
 - [Remove the SALT chip.](#Remove-the-SALT-chip)
 - [Install a DIP socket.](#Install-a-DIP-socket)
