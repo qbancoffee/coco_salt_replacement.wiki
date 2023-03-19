@@ -28,4 +28,7 @@ Once the SALT chip is removed and the solder cleaned out, you can either directl
 
 ## Install the pepper board
 Once a DIP socket is soldered in place, installing the pepper board is relatively easy, it's simply a matter of plugging it into the DIP socket.
-Since the footprint of the pepper board is larger than the footprint of a 16 pin DIP package, you will not be able to see the the pins if you install the pepper board while looking at it from above. Move your head around the CoCo or tilt your CoCo so that you can make sure the pepper board pins are properly aligned when installing it. Once installed, make sure the pepper board is installed with the correct orientation, make sure there are no bent pins, and especially make sure that the board was not installed with the pins offset. The pepper board can be damaged if improperly installed.
+Since the footprint of the pepper board is larger than the footprint of a 16 pin DIP package, you will not be able to see the the pins if you install the pepper board while looking at it from above. Move your head around the CoCo or tilt your CoCo so that you can make sure the pepper board pins are properly aligned when installing it. Once installed, make sure the pepper board is in the correct orientation, make sure there are no bent pins, and especially make sure that the board was not installed with the pins offset. The pepper board can be damaged if improperly installed.
+The top part of the pepper board has a footprint for a 16 pin DIP socket on the silkscreen to mark its orientation, note that the divot matches the divot on the SALT chip. See the image below.
+<br>
+<img src="https://github.com/qbancoffee/coco_salt_replacement/blob/master/images/pepper_installed_zoomed_in.jpg" width="450">
