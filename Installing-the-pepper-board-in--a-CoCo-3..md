@@ -32,3 +32,11 @@ Since the footprint of the pepper board is larger than the footprint of a 16 pin
 The top part of the pepper board has a footprint for a 16 pin DIP socket on the silkscreen to mark its orientation, note that the divot matches the divot on the SALT chip. See the image below.
 <br>
 <img src="https://github.com/qbancoffee/coco_salt_replacement/blob/master/images/pepper_installed_zoomed_in.jpg" width="450">
+<br>
+The pepper board is laid out so that the small heat sink is beyond the top edge of the CoCo's keyboard. Below is an image of the pepper board installed and the keyboard in place.
+<br>
+<br>
+<img src="https://github.com/qbancoffee/coco_salt_replacement/blob/master/images/pepper_installed_with_keyboard.jpg" width="450">
+<br>
+<br>
+At this point the pepper board should be properly installed and all that is left is for you turn your CoCo on and have fun, enjoy!
